@@ -1,2 +1,2 @@
 # llm-zoomcamp-code
-llm jurny
+llm 
